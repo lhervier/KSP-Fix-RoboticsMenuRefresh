@@ -1,0 +1,4 @@
+obj/
+GameData/KSPFixRoboticsMenuRefresh/*.dll
+GameData/*.zip
+__pycache__/
